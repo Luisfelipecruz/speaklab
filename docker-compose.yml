@@ -27,7 +27,7 @@ services:
     # exactly once, on an empty volume, and silently diverges after that.
     # Pinned to a minor release, so a security release arrives as a reviewed change to
     # this line rather than whenever the tag moves.
-    image: postgres:16.15
+    image: postgres:16.16
     environment:
       POSTGRES_DB: ${DB_NAME:-speaklab}
       POSTGRES_USER: ${DB_USER:-speaklab}
